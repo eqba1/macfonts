@@ -1,0 +1,15 @@
+.DS_Store
+._*
+__MACOSX/
+*.zip
+*.tmp
+
+# Fonts are copyrighted: use your own copies, never commit them
+fonts/*
+!fonts/.gitkeep
+*.ttf
+*.otf
+*.ttc
+*.TTF
+*.OTF
+*.TTC
